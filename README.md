@@ -80,5 +80,3 @@ combined with an Insight tab that visualizes study patterns and weekly progress.
 
 감사합니다
 
----
-🌱 I’m currently learning Docker and CI/CD

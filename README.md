@@ -19,7 +19,7 @@
 
 ---
 
-## 🚀 **Sync Mate — My Main Project**
+## 🚀 **Sync Mate — My Main Project (Out of Service Now)**
 
 **A dual-layer checklist system connecting team and personal tasks,  
 combined with an Insight tab that visualizes study patterns and weekly progress.**

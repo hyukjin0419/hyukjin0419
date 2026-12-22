@@ -2,13 +2,20 @@
 
 **Software engineer, backend-focused. Seoul.**
 
-I build features for a live service, and I trace the cause when something breaks in production.
+I don't stop at the symptom. When something breaks, I trace it to the real cause, even when the problem isn't clearly defined yet.
 
 - Now: Software Engineer at **Sicpama** (Feb 2026 – present). QR ordering and CRM for restaurants and cafés in Korea and Singapore. TypeScript, Node.js, MySQL, AWS
 - B.S. in Engineering (Computer Science) and B.A. in Management, Handong Global University (Aug 2026)
 - Work code is private, so this page shows my own projects
 
 [Email](mailto:hjchoi.career@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hyukjinchoi/)
+
+## At work
+
+- **Production troubleshooting.** Trace failures through AWS CloudWatch logs, reproduce them, and fix the cause
+- **SQL query optimization.** Rewrote a query that re-read all of a store's orders. A one-day search went from 4.99 s to 0.084 s in production
+- **AI agent for store owners.** Built the backend that answers questions from store data, using token-authenticated APIs instead of direct database access
+- **Refunds.** Built the reversal of coupons, points, prepaid credit, and membership tiers when an order is refunded
 
 ## Projects
 
